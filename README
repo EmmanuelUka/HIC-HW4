@@ -1,0 +1,10 @@
+# How to run the file
+
+1. Make sure python is installed on your computer
+2. Make sure the file additive-cyper.py is saved 
+3. Navigate to the folder where the .py file is 
+4. To run, in terminal type python additive-cipher.py 
+5. And then finally follow the prompt
+    Enter Fullname
+    Enter encrpy key
+    Guess encrypted key
